@@ -1,0 +1,10 @@
+node_modules
+coverage
+junit.xml
+.scannerwork
+.git
+.gitignore
+.github
+tests
+README.md
+*.log
