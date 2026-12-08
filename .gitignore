@@ -2,6 +2,7 @@
 node_modules/
 coverage/
 .scannerwork/
+reports/
 
 # dotenv environment variable files
 .env
