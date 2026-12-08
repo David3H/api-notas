@@ -8,3 +8,4 @@ junit.xml
 tests
 README.md
 *.log
+reports/
